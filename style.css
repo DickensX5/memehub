@@ -644,3 +644,57 @@ font-size: 6vw;
 .dmbadg.dmbadge.active{
   display: flex;
 }
+
+.frnddata{
+  border: 0.2vw solid var(--border);
+  border-radius: 3vw;
+  width: 80vw;
+  height: 20vw;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  align-items: center;
+  position: relative ;
+  z-index: 2;
+  margin: 1.3vw;
+}
+
+.infofrnd{
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  
+}
+
+.frndimg{
+  display: flex;
+  height: 15vw;
+  width: 15vw;
+  border: 0.2vw solid var(--border);
+  border-radius: 50%;
+  margin-left: 3vw;
+  margin-top: 2vw;
+  object-fit: cover;
+}
+
+.themname{
+  font-size: 5.5vw;
+  margin-right: 10vw;
+  margin-top: 3vw;
+}
+
+.frnddata button{
+  position: absolute;
+  top: 11vw;
+  left: 50vw;
+  height: 7vw;
+  z-index: 2.3;
+}
+
+.frnddata:hover{
+  background: var(--blur);
+}
+
+.frinddata:active{
+  background: var(--blur);
+}
