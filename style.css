@@ -743,3 +743,28 @@ font-size: 6vw;
     border-bottom: 1vw solid var(--primary-light);
   
 }
+
+.notipg{
+  
+}
+
+.notcard{
+  border: 0.1vw solid var(--border);
+  text-align: left;
+  padding: 2vw;
+  width: 97%;
+  min-height: 12vw;
+  align-content: center;
+  font-size: 3vw;
+  margin: 0.5vw;
+}
+
+.notcard.new{
+  border-left: 0.7vw solid var(--primary);
+  border-bottom: 0.7vw solid var(--primary);
+  background: var(--blur);
+}
+
+.notname{
+  color: var(--primary-light);
+}
