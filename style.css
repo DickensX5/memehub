@@ -424,6 +424,10 @@ font-size: 6vw;
   margin: 1vw;
   display: flex;
   flex-direction: column;
+  
+    &:active{
+    background: var(--blur);
+  }
 }
 
 .Meme .profilepic{
@@ -744,9 +748,6 @@ font-size: 6vw;
   
 }
 
-.notipg{
-  
-}
 
 .notcard{
   border: 0.1vw solid var(--border);
@@ -767,4 +768,95 @@ font-size: 6vw;
 
 .notname{
   color: var(--primary-light);
+}
+
+
+
+.toper{
+  border: 0.2vw solid var(--border);
+  width: 100%;
+  height: 70vw;
+  padding: 2vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 3vw ;
+  backdrop-filter: blur(14vw);
+  background: linear-gradient( to bottom, black,var(--primary-light));;
+}
+
+.wopro{
+  transition: all 0.6s ease;
+  
+  &:active{
+    background:var(--blur);
+  }
+}
+
+.proimg{
+  height: 62vw;
+  width: 70vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.6s ease;
+  
+  /*&:hover{
+    background:var(--blur);
+  }*/
+  
+  &:active{
+    background:var(--blur);
+  }
+}
+
+.toper p{
+  font-size: 4vw;
+  margin: 2vw;
+}
+
+.propi{
+  width: 40vw;
+  height: 40vw;
+  border-radius: 50%;
+  box-sizing: border-box;
+  object-fit: cover;
+}
+
+.propost{
+  margin: 2vw;
+  width: 98%;
+  height: 10vw;
+}
+
+.proh{
+  color: var(--primary-light);
+  font-size: 4vw;
+  width: 95%;
+  margin: 2vw;
+  margin-top: 4vw;
+  display: flex;
+  justify-content: space-between;
+}
+
+hr{
+  width: 100%;
+  border-color: var(--border);
+}
+
+.proposts{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.fmesg{
+  width: 99%;
+  height: 11vw;
+  margin-top: 0.7vw;
+}
+
+.msgc{
+  color:white;
 }
