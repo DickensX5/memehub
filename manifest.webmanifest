@@ -1,0 +1,20 @@
+{
+  "name": "MemeHub",
+  "short_name": "MemeHub",
+  "description": "Create, laugh and connect.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a0b0f",
+  "theme_color": "#66bc31",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./assets/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
